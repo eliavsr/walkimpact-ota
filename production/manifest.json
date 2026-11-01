@@ -1,8 +1,8 @@
 {
-  "version": 4363,
+  "version": 4378,
   "channel": "production",
-  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4363.zip",
-  "notes": "Exercise player: music, nature or silence, with a volume slider (#123)",
-  "builtAt": "2026-10-30T06:29:31.130Z",
+  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4378.zip",
+  "notes": "Release 2.1.14 / 2.124643.9: clinical library, admin clinical review, what's new for therapists (#125)",
+  "builtAt": "2026-11-01T18:27:30.625Z",
   "minVersion": 4362
 }
