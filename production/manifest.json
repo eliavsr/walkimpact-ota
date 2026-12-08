@@ -1,8 +1,8 @@
 {
-  "version": 4519,
+  "version": 4540,
   "channel": "production",
-  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4519.zip",
-  "notes": "Release 2.1.17: therapist workspace (home, patient page, week plan)",
-  "builtAt": "2026-12-08T12:16:34.321Z",
+  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4540.zip",
+  "notes": "Merge branch 'claude/vigilant-franklin-g0dcnv'",
+  "builtAt": "2026-12-08T15:16:38.605Z",
   "minVersion": 4511
 }
