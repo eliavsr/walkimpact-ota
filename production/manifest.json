@@ -1,8 +1,8 @@
 {
-  "version": 4506,
+  "version": 4511,
   "channel": "production",
-  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4506.zip",
-  "notes": "Merge remote-tracking branch 'origin/main' into claude/vigilant-franklin-g0dcnv",
-  "builtAt": "2026-12-08T09:48:56.378Z",
-  "minVersion": 4506
+  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4511.zip",
+  "notes": "Release 2.1.16 (Android 62) / 2.124643.11 (iOS 40)",
+  "builtAt": "2026-12-08T11:12:35.515Z",
+  "minVersion": 4511
 }
