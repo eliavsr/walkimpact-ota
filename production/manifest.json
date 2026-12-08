@@ -1,8 +1,8 @@
 {
-  "version": 4511,
+  "version": 4519,
   "channel": "production",
-  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4511.zip",
-  "notes": "Release 2.1.16 (Android 62) / 2.124643.11 (iOS 40)",
-  "builtAt": "2026-12-08T11:12:35.515Z",
+  "url": "https://raw.githubusercontent.com/eliavsr/walkimpact-ota/main/production/4519.zip",
+  "notes": "Release 2.1.17: therapist workspace (home, patient page, week plan)",
+  "builtAt": "2026-12-08T12:16:34.321Z",
   "minVersion": 4511
 }
